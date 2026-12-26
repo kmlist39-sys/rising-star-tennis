@@ -2,16 +2,25 @@
 
 고교 테니스부에서 시작해 국내 투어와 세계 무대까지 도전하세요. 12개 대회에서 우승을 노리고, 훈련과 장비 선택으로 나만의 선수를 키울 수 있습니다.
 
-## v0.6.0 플레이 테스트
+## v0.7.0 플레이 테스트
 
 | 기기 | 다운로드 | 파일 크기 |
 | --- | --- | --- |
-| 안드로이드 7.0 이상 · ARM64, x86_64 | **[APK 받기](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.6.0/RisingStarTennis-test.apk)** | 145.0 MiB |
-| Windows 64비트 | **[EXE 받기](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.6.0/RisingStarTennis.exe)** | 199.5 MiB |
+| 안드로이드 7.0 이상 · ARM64, x86_64 | **[APK 받기](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.7.0/RisingStarTennis-test.apk)** | 145.2 MiB |
+| Windows 64비트 | **[EXE 받기](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.7.0/RisingStarTennis.exe)** | 199.7 MiB |
 
-[릴리스 안내와 파일 목록](https://github.com/kmlist39-sys/rising-star-tennis/releases/tag/v0.6.0)
+[릴리스 안내와 파일 목록](https://github.com/kmlist39-sys/rising-star-tennis/releases/tag/v0.7.0)
 
-휴대폰에서는 APK를 다운로드한 뒤 파일을 열어 설치하세요. 버전 0.5.0을 사용 중이라면 기존 앱을 지우지 않고 업데이트한 뒤 **이어서 플레이**를 선택하세요. Windows에서는 내려받은 EXE를 바로 실행할 수 있습니다. 첫 실행 시 3D 선수와 코트를 준비하는 데 시간이 걸릴 수 있습니다.
+휴대폰에서는 APK를 다운로드한 뒤 파일을 열어 설치하세요. 버전 0.6.0을 사용 중이라면 기존 앱을 지우지 않고 업데이트한 뒤 **이어서 플레이**를 선택하세요. Windows에서는 내려받은 EXE를 바로 실행할 수 있습니다. 첫 실행 시 3D 선수와 코트를 준비하는 데 시간이 걸릴 수 있습니다.
+
+## 새 동작을 바로 보는 법
+
+**훈련 → 동작 보기 → 다이빙 또는 슬라이딩 → 타점 정지**를 누르세요. 선수를 드래그해 각도를 바꾸거나 0.25배속으로 발 디딤과 팔 동작을 살펴볼 수 있습니다.
+
+- 먼 공 쪽으로 달리며 샷을 누르고, 라켓이 닿을 시점에 손을 떼세요. 선수가 바깥발로 미끄러지며 치고, 슬라이딩으로도 닿기 힘든 낮은 공에는 몸을 날립니다. 성공하면 특별한 관중 함성이 들립니다.
+- 옆으로 달릴 때 몸이 진행 방향으로 돌아갑니다. 선수의 어깨와 소매, 손목, 스윙과 착지, 시선과 표정도 다듬었습니다. 득실점은 코트 쪽에서 가까이 보여 줍니다.
+- 기본 샷의 소리는 세 가지가 번갈아 나옵니다. 서브, 스매시, 강타, 슬라이스, 발리와 몸을 뻗어 친 타구는 각각 다른 소리로 들립니다.
+- 퍼펙트 서브의 노란 칸은 경기 시간 기준 앞뒤 34ms로 좁아졌습니다. 초록 칸은 그대로입니다. 랠리에서 최고 판정을 받으려면 버튼을 떼는 순간과 라켓 중심에 맞는 위치가 모두 정확해야 합니다.
 
 ## 전체 화면과 화질
 
@@ -26,7 +35,7 @@
 2. 흰 막대가 위쪽 게이지의 **초록 칸 안에 들어오면 같은 버튼을 다시 누르세요.** 두 번째로 누르는 순간에 서브합니다. 가운데 노란 칸은 퍼펙트 서브입니다.
 3. 너무 이르거나 늦게 누르면 **폴트**입니다. 두 번 연속 실패하면 **더블 폴트**로 상대가 득점합니다. 공만 띄우고 스윙하지 않았다면 다시 토스할 수 있습니다.
 4. 랠리 중에는 **민트색 발자국** 쪽으로 뛰면서 샷을 누르고 **공이 라켓에 닿을 때 손을 떼세요.** 오래 누를수록 힘이 모입니다. 공이 지나갈 때까지 누르고 있으면 공을 놓칩니다. 노란 원은 상대가 보낸 공이 처음 튈 자리입니다.
-5. 멀리 오는 공을 쫓을 때는 스틱을 끝까지 밀고 샷을 놓으면 미끄러지며 칠 수 있습니다. 높은 공은 점프 스매시로, 강타는 정확한 타이밍에 맞춰 수비해 보세요.
+5. 높은 공은 점프 스매시로, 강타는 정확한 타이밍에 맞춰 수비해 보세요.
 
 ## 세트와 저장
 
@@ -54,7 +63,7 @@
 <summary>파일 무결성 확인용 SHA-256</summary>
 
 ```text
-ef17db08cdfb8308234488aab4161ef260c91cd41db1516b39c8b0d1c390d441  RisingStarTennis-test.apk
-5c3812ab8078c9fb9cb9ee5ad4daf5a5f33a6102fc41a9c4a8c3e135a8a55303  RisingStarTennis.exe
+452d4d7f7e5989529b24e81aa8782635ab0dc959468f348a5262dcd83da9250d  RisingStarTennis-test.apk
+a35d7f611fb0678e41b6a1717b380c8bd1e09b7f8bea6fe20416f57406768cba  RisingStarTennis.exe
 ```
 </details>
