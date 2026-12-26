@@ -2,22 +2,38 @@
 
 고교 테니스부에서 시작해 국내 투어와 세계 무대까지 도전하세요. 12개 대회에서 우승을 노리고, 훈련과 장비 선택으로 나만의 선수를 키울 수 있습니다.
 
-## v0.4.0 플레이 테스트
+## v0.5.0 플레이 테스트
 
 | 기기 | 다운로드 | 파일 크기 |
 | --- | --- | --- |
-| 안드로이드 7.0 이상 · ARM64, x86_64 | **[APK 받기](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.4.0/RisingStarTennis-test.apk)** | 142.7 MB |
-| Windows 64비트 | **[EXE 받기](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.4.0/RisingStarTennis.exe)** | 195.0 MB |
+| 안드로이드 7.0 이상 · ARM64, x86_64 | **[APK 받기](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.5.0/RisingStarTennis-test.apk)** | 138.1 MB |
+| Windows 64비트 | **[EXE 받기](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.5.0/RisingStarTennis.exe)** | 195.1 MB |
 
-[릴리스 안내와 파일 목록](https://github.com/kmlist39-sys/rising-star-tennis/releases/tag/v0.4.0)
+[릴리스 안내와 파일 목록](https://github.com/kmlist39-sys/rising-star-tennis/releases/tag/v0.5.0)
 
-휴대폰에서는 APK를 다운로드한 뒤 파일을 열어 설치하세요. 버전 0.3.0을 사용 중이라면 기존 앱을 지우지 않고 업데이트한 뒤 **이어서 플레이**를 선택하세요. Windows에서는 내려받은 EXE를 바로 실행할 수 있습니다. 기기에 따라 첫 3D 화면을 준비하는 데 시간이 걸릴 수 있습니다.
+휴대폰에서는 APK를 다운로드한 뒤 파일을 열어 설치하세요. 버전 0.4.0을 사용 중이라면 기존 앱을 지우지 않고 업데이트한 뒤 **이어서 플레이**를 선택하세요. Windows에서는 내려받은 EXE를 바로 실행할 수 있습니다. 기기에 따라 첫 3D 화면을 준비하는 데 시간이 걸릴 수 있습니다.
 
-## 첫 경기
+## 첫 서브
 
-- 방향키 또는 화면 왼쪽의 스틱으로 조준하세요. 위로 밀면 길게, 아래로 밀면 짧게 칩니다.
-- 서브와 샷은 버튼이나 스페이스바를 길게 눌러 충전하세요. 다음 공이 오면 손을 뗐다가 다시 누르세요.
-- 랠리 중 로브(X)와 슬라이스(C)를 쓸 수 있습니다. **훈련 → 동작 보기**에서 타점에 멈추고 시점을 돌려 보세요.
+1. **토스**를 한 번 짧게 눌러 공을 띄웁니다.
+2. 같은 버튼을 다시 누르고 힘을 모읍니다. 위쪽의 흰 막대가 **초록 칸**에 왔을 때 손을 떼면 서브합니다. 파워가 MAX일 때 가운데 노란 칸에 맞추면 퍼펙트 서브입니다.
+3. 너무 일찍 놓거나 타이밍을 넘기면 **폴트**입니다. 한 번 더 실패하면 **더블 폴트**로 상대가 득점합니다. 공만 띄우고 스윙을 시도하지 않았다면 다시 토스할 수 있습니다.
+
+## 코트에서 움직이고 치기
+
+왼쪽 스틱으로 공을 따라 뛰면서 샷을 누르고 **공이 라켓 앞에 왔을 때 손을 떼세요.** 누르는 동안 힘이 모이고, 계속 누르면 공을 놓칩니다. 내 타구의 조준점은 숨기고 상대가 보낸 공의 낙하 위치만 노란 원으로 표시합니다.
+
+| 동작 | 터치 | 키보드 | 게임패드 |
+| --- | --- | --- | --- |
+| 이동 | 왼쪽 스틱 | WASD 또는 방향키 | 왼쪽 스틱 또는 십자키 |
+| 토스 · 서브 · 샷 | 큰 버튼 | 스페이스 | A |
+| 로브 | 로브 | X | Y |
+| 슬라이스 | 슬라이스 | C | X |
+| 이동과 다른 방향으로 치기 | 샷 버튼을 끌어 놓기 | WASD로 이동하며 방향키 | 오른쪽 스틱 |
+| 일시 정지 | 오른쪽 위 버튼 | P 또는 Esc | Start |
+
+- 랠리 중에는 네트 앞까지 자유롭게 움직일 수 있습니다. 직접 서브를 준비할 때는 베이스라인 뒤에서 좌우로 이동하세요. 상대 서브는 공이 한 번 튄 뒤에 받아야 합니다.
+- **훈련 → 자유 연습**에서는 점수와 컨디션에 영향 없이 코트를 돌아다니며 발리와 리턴을 연습할 수 있습니다. **동작 보기**에서는 타점에서 멈춰 여러 각도로 자세를 확인할 수 있습니다.
 
 오프라인 1인용 테스트 버전입니다. 진행 내용은 각 기기에 저장됩니다. 세계 랭킹은 게임 내 기록이며 스타 충전은 무료입니다. APK는 테스트 서명이고 Windows 파일에는 코드 서명이 없습니다.
 
@@ -25,7 +41,7 @@
 <summary>파일 무결성 확인용 SHA-256</summary>
 
 ```text
-14d3abab804234f8bdd333a1d8f62099d2a341ab3ba4c09a4c2446edb1c32c5d  RisingStarTennis-test.apk
-4b728e53971b6d919f3cb52b2fc2adee100ff70781098e4f2d1a8b20a0811b8f  RisingStarTennis.exe
+74abd47835499c2b648677521924d5325dbbdb55c307259d9ef4021850dcd890  RisingStarTennis-test.apk
+faa94a223bd5e19ef8bcb01afd23dc25abfb090a4f494a804b825f75922e4f36  RisingStarTennis.exe
 ```
 </details>
