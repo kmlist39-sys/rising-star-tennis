@@ -2,16 +2,16 @@
 
 열일곱 살 한빛고 신입 선수 한서아의 첫 경기부터 뉴욕 결승까지 직접 뛰어보세요. 고교 3개, 국내 6개, 월드 15개 대회에서 만나는 상대는 300명입니다.
 
-**[실시간 대전과 설치 안내](https://rising-star-tennis.kmlist.chatgpt.site/) · [52초 시연 영상](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.11.0/RisingStarTennis-Online.mp4) · [오프닝](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.11.0/RisingStarTennis-Intro-Mobile.mp4)**
+**[실시간 대전과 설치 안내](https://rising-star-tennis.kmlist.chatgpt.site/) · [52초 시연 영상](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.12.0/RisingStarTennis-Online.mp4) · [오프닝](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.12.0/RisingStarTennis-Intro-Mobile.mp4)**
 
-## v0.11.0 내려받기
+## v0.12.0 내려받기
 
 | 기기 | 설치 파일 | 크기 |
 | --- | --- | --- |
-| Android 7 이상 · ARM64, x86_64 | **[안드로이드 APK](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.11.0/RisingStarTennis-test.apk)** | 343.9 MiB |
-| Windows 64비트 | **[Windows EXE](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.11.0/RisingStarTennis.exe)** | 385.2 MiB |
+| Android 7 이상 · ARM64, x86_64 | **[안드로이드 APK](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.12.0/RisingStarTennis-test.apk)** | 352.0 MiB |
+| Windows 64비트 | **[Windows EXE](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.12.0/RisingStarTennis.exe)** | 393.3 MiB |
 
-[업데이트 안내](https://github.com/kmlist39-sys/rising-star-tennis/releases/tag/v0.11.0) · [이전 버전](https://github.com/kmlist39-sys/rising-star-tennis/releases/tag/v0.10.0)
+[업데이트 안내](https://github.com/kmlist39-sys/rising-star-tennis/releases/tag/v0.12.0) · [이전 버전](https://github.com/kmlist39-sys/rising-star-tennis/releases/tag/v0.11.0)
 
 **경기 횟수에 제한이 없는 무료 플레이 테스트입니다.** 모든 상품 가격과 구매는 체험용입니다. 실제 결제와 자동 갱신이 없습니다. 광고는 Google 테스트 광고와 게임 내 상품 소개를 사용합니다.
 
@@ -20,20 +20,41 @@
 
 카메라로 아래 코드를 읽으면 위의 Android 설치 파일을 받습니다.
 
-[<img alt="라이징 스타 안드로이드 설치 QR" src="guide/android-v0110.png" width="216">](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.11.0/RisingStarTennis-test.apk)
+[<img alt="라이징 스타 안드로이드 설치 QR" src="guide/android-v0120.png" width="216">](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.12.0/RisingStarTennis-test.apk)
 </details>
 
 Android는 테스트 서명 APK입니다. Windows는 별도 설치 과정이 없는 단일 실행 파일이며 코드 서명이 없습니다. 처음 코트를 불러올 때 기기에 따라 그래픽 준비 시간이 필요합니다.
 
 **업데이트할 때 기존 앱을 지우지 마세요.** 같은 기기에 설치하고 ‘이어서 플레이’를 누르면 기존 대진, 세트 진행 상황과 장비를 유지합니다. 기록은 기기에 저장되며 앱 데이터나 저장 파일을 지우면 사라집니다.
 
-선수 등록을 마친 이전 버전의 스타는 19,900원 상품이 240스타에서 2,000스타로 바뀐 데 맞춰 한 번 환산합니다. 보유 스타에 25/3을 곱하고 반올림합니다. 예를 들어 72스타는 600스타가 됩니다.
+0.10 이하 버전에서 등록한 선수는 19,900원 상품이 240스타에서 2,000스타로 바뀐 데 맞춰 스타를 한 번 환산합니다. 0.11.0에서 이미 환산한 금액은 유지됩니다. 보유 스타에 25/3을 곱하고 반올림합니다. 예를 들어 72스타는 600스타가 됩니다.
+
+## 얼굴 고르기
+
+[게임 속 여섯 얼굴을 직접 돌려 보기](https://rising-star-tennis.kmlist.chatgpt.site/#draft)
+
+![처음 고르는 여섯 얼굴과 추천 헤어](guide/faces-v0120.webp)
+
+새 선수는 **게임 시작 → 얼굴 선택 → 다음 · 선수 등록** 순서로 만듭니다. 이미 커리어가 있다면 **홈 → 헤어샵 → 얼굴 변경**에서 무료로 바꾸세요. 새 커리어를 시작할 필요가 없습니다.
+
+| 얼굴 | 추천 헤어 | 특징 |
+| --- | --- | --- |
+| 01 맑음 | 바람 포니 | 갈색 눈과 부드러운 미소 |
+| 02 햇살 | 복숭아 트윈 | 둥근 볼과 꿀빛 눈동자 |
+| 03 시크 | 네이비 숏컷 | 선명한 눈꼬리와 푸른 눈 |
+| 04 활기 | 코코 퍼프 | 주근깨와 초록빛 눈 |
+| 05 차분 | 라일락 땋기 | 갸름한 얼굴과 보랏빛 눈 |
+| 06 당당 | 체리 포니 | 또렷한 눈매와 한쪽 볼의 점 |
+
+왼쪽의 선수를 좌우로 끌어 옆모습을 보고 **정면**을 눌러 돌아오세요. **현재 헤어**는 지금 쓰는 헤어와 염색을 유지합니다. **추천 헤어**는 무료 헤어까지 함께 적용합니다. 얼굴 선택은 능력치, 소지품과 전적에 영향을 주지 않습니다. 등록한 얼굴은 선수 도감, 재생 영상과 온라인 대전에도 표시됩니다. 상대의 게임도 v0.12.0으로 업데이트해야 여섯 얼굴이 모두 보입니다.
+
+![현재 헤어를 유지하며 얼굴만 바꾸기](guide/current-v0120.webp)
 
 ## 온라인 대전
 
-![온라인 경기 전 두 선수의 OVR, 승점과 전적](guide/online-v0110.webp)
+![온라인 경기 전 두 선수의 OVR, 승점과 전적](guide/online-v0120.webp)
 
-[서버 상태와 다운로드](https://rising-star-tennis.kmlist.chatgpt.site/)에서 두 기기에 v0.11.0을 설치하세요. 각자 선수 등록과 첫 상담을 마치면 홈 오른쪽 아래 **온라인**을 누를 수 있습니다. 부상을 입었다면 먼저 회복하세요.
+[서버 상태와 다운로드](https://rising-star-tennis.kmlist.chatgpt.site/)에서 두 기기에 v0.12.0을 설치하세요. 각자 선수 등록과 첫 상담을 마치면 홈 오른쪽 아래 **온라인**을 누를 수 있습니다. 부상을 입었다면 먼저 회복하세요.
 
 1. 온라인에서 사용할 닉네임을 2~10자로 만드세요. 한글, 영문, 숫자와 밑줄을 사용할 수 있습니다. 실명과 연락처는 쓰지 마세요.
 2. **상대 찾기**를 누르면 OVR, 승점, 승률과 경기 수가 비슷한 상대부터 찾습니다. 처음에는 OVR 차이 4, 승점 차이 85 이내에서 검색하고 8초, 18초, 30초, 55초에 범위를 넓힙니다. 30초 후에는 **AI와 연습하기**를 선택할 수 있습니다. 연습 중에도 검색이 이어지며 다른 이용자가 연결되면 연습을 끝내고 대전으로 전환합니다.
@@ -51,7 +72,9 @@ Android는 테스트 서명 APK입니다. Windows는 별도 설치 과정이 없
 
 온라인 경기에서는 설정을 열어도 시간이 흐릅니다. 연결이 끊긴 것을 서버가 감지하면 15초간 재접속을 기다립니다. 이때 돌아오면 끝난 포인트는 유지하고 진행 중이던 한 포인트를 다시 합니다. 경기 중 한 명만 돌아오지 않거나 기권하면 상대가 이깁니다. 시작 전에 취소되거나 양쪽 연결이 모두 끊겨 무효가 된 경기는 승점이 바뀌지 않습니다.
 
-온라인 전적은 기기별 식별 키로 구분합니다. 서버에는 임의 키에서 만든 식별값, 닉네임, 장착한 장비와 스타일, 능력치, 승점, 승패와 최근 랭크 전적을 저장합니다. 경기 중에는 두 기기 사이에서 이동과 샷 정보를 교환합니다. 앱이나 저장 파일을 지우면 전적에 다시 접근하기 어려울 수 있습니다. 선수 육성 데이터는 기기에 남습니다. 이 테스트 버전은 장비와 능력치를 기기에서 읽으며, 서버에서 서브 순서와 타구 범위, 득점, 최종 승점 반영을 처리합니다.
+타구마다 서버 시간을 기준으로 양쪽 공의 위치를 보정합니다. 평소와 다른 기기나 통신 환경에서는 지연이 생길 수 있습니다.
+
+온라인 전적은 기기별 식별 키로 구분합니다. 서버에는 임의 키에서 만든 식별값, 닉네임, 장착한 장비와 스타일, 능력치, 승점, 승패와 최근 랭크 전적을 저장합니다. 경기 중에는 두 기기 사이에서 이동과 샷 정보를 교환합니다. 앱이나 저장 파일을 지우면 전적에 다시 접근하기 어려울 수 있습니다. 선수 육성 데이터는 기기에 남습니다. 서울의 별도 데이터베이스에 랭크 경기 시각, 선수 식별값과 OVR, 점수 및 승점 변동을 보관합니다. 여기에 닉네임이나 기기의 로그인 키는 넣지 않습니다. 이 테스트 버전은 장비와 능력치를 기기에서 읽으며, 서버에서 서브 순서와 타구 범위, 득점, 최종 승점 반영을 처리합니다.
 
 ## 첫 경기
 
@@ -71,7 +94,7 @@ Android는 테스트 서명 APK입니다. Windows는 별도 설치 과정이 없
 
 ![코트 컬렉션 아홉 가지 착용 예시](guide/court-collection.webp)
 
-- **상점 → 스타일 숍**에서 의상 9벌, 헤어 18종, 장식 3종을 입어 보세요. 헤어 컬러는 기본색을 포함해 12종입니다. 선수를 좌우로 드래그해서 앞뒤를 확인하세요.
+- **홈 → 헤어샵**에서 의상 9벌, 헤어 24종, 장식 3종을 입어 보세요. 헤어 컬러는 기본색을 포함해 12종입니다. 선수를 좌우로 드래그해서 앞뒤를 확인하세요.
 - 단발머리 교복 팩과 아이돌 팩은 각각 2,500스타에서 20% 할인한 2,000스타입니다. 갖고 있는 품목은 제외하고 나머지에만 할인율을 적용합니다. 코인으로 살 수 있는 의상과 헤어도 있습니다.
 - **코디 세트**는 옷·라켓·모자·스킨으로 조합한 12가지 묶음입니다. 이미 가진 품목을 제외하고 남은 가격에 20% 할인이 적용됩니다.
 
