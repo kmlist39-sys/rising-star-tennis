@@ -168,11 +168,11 @@ Android는 테스트 서명 APK입니다. Windows는 별도 설치 과정이 없
 - 커리어와 연습 경기는 6게임 이상을 따고 두 게임 이상 앞서면 한 세트를 이깁니다. 6대6이 되면 7점 이상을 따고 2점 이상 앞설 때까지 타이브레이크를 합니다.
 - 커리어에서는 포인트가 끝날 때와 첫 폴트 직후에 저장합니다. **저장하고 홈으로 → 경기 이어하기**로 점수와 서브 기회를 복원합니다. 랠리 중에 나갔다면 해당 포인트부터 다시 합니다.
 
-<details>
-<summary>파일 확인용 SHA-256</summary>
+## 설치 파일 확인
+
+[GitHub 릴리스의 v0.12.0 SHA-256 목록](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.12.0/RisingStarTennis-v0120-SHA256.txt)에서 설치 파일과 영상, 안내 이미지의 검증값을 받을 수 있습니다.
 
 ```text
-b348fe808b5cb93a8a5982e80f4f4beccb265484a7e471f03c637af48cc15a74  RisingStarTennis-test.apk
-48f9922ce456a28d14a72d97f39ed562a30b13631fc511c07f0ed0a287116a5e  RisingStarTennis.exe
+865b5fff66b7ee0b56ca530c59667d29a7061fcd88bc30a79e0159085be0df73  RisingStarTennis-test.apk
+2d7551c98812f7682a01b6c665230054544dbffe2d6555d793106fe6dcf86bc4  RisingStarTennis.exe
 ```
-</details>
