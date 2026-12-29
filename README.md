@@ -1,29 +1,34 @@
 # 라이징 스타 : 테니스선수 키우기
 
-**[Android APK 받기](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.16.0/RisingStarTennis-test.apk) · [선수 만들기](https://rising-star-tennis.kmlist.chatgpt.site/#draft) · [랭커 360° 체험](https://rising-star-tennis.kmlist.chatgpt.site/#season) · [오프닝 영상](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.16.0/RisingStarTennis-Intro.mp4)**
+**[Android APK 받기](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.16.1/RisingStarTennis-test.apk) · [선수 만들기](https://rising-star-tennis.kmlist.chatgpt.site/#draft) · [랭커 360° 체험](https://rising-star-tennis.kmlist.chatgpt.site/#season) · [오프닝 영상](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.16.1/RisingStarTennis-Intro.mp4)**
 
 고교, 국내, 월드 시즌의 24개 대회를 돌며 300명의 선수와 경쟁하고 세계 랭킹 1위에 도전하세요. 육성한 선수로 실시간 자동 매치와 친구 대전을 즐길 수 있습니다.
 
 첫 상담에서 공격을 선택하면 파워, 발 빠른 테니스를 선택하면 스피드가 기본 0.12 오릅니다. 그다음부터는 대회 성적과 훈련이 성장의 중심이 됩니다.
 
-## Android v0.16.0
+## Android v0.16.1
+
+초반 상대는 가까운 쪽으로 공을 보내며 랠리가 길어지면 코트 모서리까지 활용합니다. 온라인 랭킹에서 닉네임을 누르면 선택한 선수만 크게 볼 수 있어요.
+
+0.16.1에서 화면 보호 영역에 따라 오프닝이 작아지는 문제를 고쳤습니다. 첫 계정 연결 때 로그인 방법을 불러오지 못하면 한 번 더 확인합니다. 같은 기기에서는 기존 앱을 지우지 않고 업데이트하세요.
 
 | 파일 | 용도 |
 | --- | --- |
-| **[설치 APK](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.16.0/RisingStarTennis-test.apk)** | Android 7 이상, ARM64 또는 x86-64 · 약 437 MB |
-| [오프닝](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.16.0/RisingStarTennis-Intro.mp4) · [모바일 영상](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.16.0/RisingStarTennis-Intro-Mobile.mp4) | 서아의 원래 포니테일과 새 경기복으로 촬영한 코트 영상 · 20초 |
-| [새 플레이 영상](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.16.0/RisingStarTennis-Tour.mp4) | 랭킹 선수 한 바퀴, 추천 코디, 라켓 뽑기와 마구 7종 · 37.5초 |
+| **[설치 APK](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.16.1/RisingStarTennis-test.apk)** | Android 7 이상, ARM64 또는 x86-64 · 약 437 MB |
+| [오프닝](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.16.1/RisingStarTennis-Intro.mp4) · [모바일 영상](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.16.1/RisingStarTennis-Intro-Mobile.mp4) | 서아의 원래 포니테일과 새 경기복으로 촬영한 코트 영상 · 20초 |
+| [선수 보기 조작 영상](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.16.1/RisingStarTennis-Profile360.mp4) | 안드로이드에서 선수만 보기, 360° 회전, 얼굴 확대와 드래그 · 16초 |
+| [새 플레이 영상](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.16.1/RisingStarTennis-Tour.mp4) | 랭킹 선수 한 바퀴, 추천 코디, 라켓 뽑기와 마구 7종 · 37.5초 |
 | [대회 이야기](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.15.0/RisingStarTennis-Tour.mp4) | 고교, 국내, 월드 무대의 소개 영상 모음 |
-| [센터 코트 음원](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.16.0/RisingStarTennis-CenterCourt.mp3) · [WAV](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.16.0/RisingStarTennis-CenterCourt.wav) | 새 오프닝의 배경음악과 경기 사운드 믹스 |
+| [센터 코트 음원](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.16.1/RisingStarTennis-CenterCourt.mp3) · [WAV](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.16.1/RisingStarTennis-CenterCourt.wav) | 새 오프닝의 배경음악과 경기 사운드 믹스 |
 | [직접 연결 하이라이트](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.14.0/RisingStarTennis-Online.mp4) | v0.14.0 안드로이드 가상 기기 두 대의 친구전 · 42초 |
 | [능력치 50과 90 비교](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.14.0/RisingStarTennis-Growth.mp4) | 주력, 공속, 회전과 리턴 타이밍 · 20초 |
-| [Godot 프로젝트](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.16.0/RisingStarTennis-Godot.zip) | 게임, 온라인 코트 소스, 로컬 테스트와 제작 기록 |
+| [Godot 프로젝트](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.16.1/RisingStarTennis-Godot.zip) | 게임, 온라인 코트 소스, 로컬 테스트와 제작 기록 |
 
-[<img alt="라이징 스타 안드로이드 테스트 APK 설치 QR" src="guide/android-v0160.png" width="214">](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.16.0/RisingStarTennis-test.apk)
+[<img alt="라이징 스타 안드로이드 테스트 APK 설치 QR" src="guide/android-v0161.png" width="214">](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.16.1/RisingStarTennis-test.apk)
 
 휴대폰으로 설치 QR을 스캔하거나 **설치 APK**를 누르세요. 이전 버전이 설치된 기기에서는 **업데이트**를 선택하세요. 앱을 삭제하거나 기기 데이터를 지우면 커리어와 온라인 기록을 잃을 수 있습니다. 이전 테스트 버전과 같은 서명을 사용합니다.
 
-경기는 횟수 제한 없이 무료입니다. 화면의 상품 가격은 체험용으로 실제 결제가 발생하지 않습니다. 이번 버전은 안드로이드용입니다. [출시 정보](https://github.com/kmlist39-sys/rising-star-tennis/releases/tag/v0.16.0) · [이전 버전](https://github.com/kmlist39-sys/rising-star-tennis/releases)
+경기는 횟수 제한 없이 무료입니다. 화면의 상품 가격은 체험용으로 실제 결제가 발생하지 않습니다. 이번 버전은 안드로이드용입니다. [출시 정보](https://github.com/kmlist39-sys/rising-star-tennis/releases/tag/v0.16.1) · [이전 버전](https://github.com/kmlist39-sys/rising-star-tennis/releases)
 
 ### 다른 기기에서 이어 하기
 
@@ -40,7 +45,7 @@
 
 ![온라인 경기 전 두 선수의 OVR, 승점과 전적](guide/versus-v0150.webp)
 
-[서버 상태와 다운로드](https://rising-star-tennis.kmlist.chatgpt.site/)에서 두 기기에 v0.16.0을 설치하세요. 각자 선수 등록과 첫 상담을 마치면 홈 오른쪽 아래 **온라인**을 누를 수 있습니다. 부상을 입었다면 먼저 회복하세요.
+[서버 상태와 다운로드](https://rising-star-tennis.kmlist.chatgpt.site/)에서 두 기기에 v0.16.1을 설치하세요. 각자 선수 등록과 첫 상담을 마치면 홈 오른쪽 아래 **온라인**을 누를 수 있습니다. 부상을 입었다면 먼저 회복하세요.
 
 1. 새로 만든 선수 이름은 첫 온라인 닉네임으로 등록됩니다. 이전 버전에서 처음 접속하거나 오프라인으로 시작한 경우 중복 확인 후 이름을 등록하세요.
 2. **상대 찾기**를 누르면 OVR, 승점, 승률, 경기 수가 비슷한 상대부터 찾습니다. 처음에는 OVR 차이 12와 통산 승점 차이 220 이내, 1초가 지나면 26과 480 이내, 3초가 지나면 전체 대기자로 넓힙니다. 30초 후에는 **AI와 연습하기**를 선택할 수 있습니다. 연습 중에도 검색이 이어지며 다른 이용자가 연결되면 연습을 끝내고 대전으로 전환합니다.
@@ -297,8 +302,8 @@
 
 ## 설치 파일 확인
 
-[GitHub 릴리스의 SHA-256 목록](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.16.0/RisingStarTennis-v0160-SHA256.txt)에서 설치 파일과 프로젝트, 영상과 QR의 검증값을 확인할 수 있습니다.
+[GitHub 릴리스의 SHA-256 목록](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.16.1/RisingStarTennis-v0161-SHA256.txt)에서 설치 파일과 프로젝트, 영상과 QR의 검증값을 확인할 수 있습니다.
 
 ```text
-9d27e5e5218bff4c13f7fe5c28750f09a9303fd124254a64a20f9eae91543449
+f93954ee3d7bb1c622f02abe6f4dc481d5d42971bd7f6fc230c665fda1adefae
 ```
