@@ -1,27 +1,29 @@
 # 라이징 스타 : 테니스선수 키우기
 
-**[Android APK 받기](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.15.0/RisingStarTennis-test.apk) · [선수 만들기](https://rising-star-tennis.kmlist.chatgpt.site/#draft) · [시즌 랭킹 안내](https://rising-star-tennis.kmlist.chatgpt.site/#season) · [오프닝 영상](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.15.0/RisingStarTennis-Intro.mp4)**
+**[Android APK 받기](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.16.0/RisingStarTennis-test.apk) · [선수 만들기](https://rising-star-tennis.kmlist.chatgpt.site/#draft) · [랭커 360° 체험](https://rising-star-tennis.kmlist.chatgpt.site/#season) · [오프닝 영상](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.16.0/RisingStarTennis-Intro.mp4)**
 
 고교, 국내, 월드 시즌의 24개 대회를 돌며 300명의 선수와 경쟁하고 세계 랭킹 1위에 도전하세요. 육성한 선수로 실시간 자동 매치와 친구 대전을 즐길 수 있습니다.
 
 첫 상담에서 공격을 선택하면 파워, 발 빠른 테니스를 선택하면 스피드가 기본 0.12 오릅니다. 그다음부터는 대회 성적과 훈련이 성장의 중심이 됩니다.
 
-## Android v0.15.0
+## Android v0.16.0
 
 | 파일 | 용도 |
 | --- | --- |
-| **[설치 APK](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.15.0/RisingStarTennis-test.apk)** | Android 7 이상, ARM64 또는 x86-64 · 약 428 MB |
-| [오프닝](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.15.0/RisingStarTennis-Intro.mp4) · [모바일 영상](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.15.0/RisingStarTennis-Intro-Mobile.mp4) | 서아의 원래 포니테일과 새 경기복으로 촬영한 코트 영상 · 20초 |
+| **[설치 APK](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.16.0/RisingStarTennis-test.apk)** | Android 7 이상, ARM64 또는 x86-64 · 약 437 MB |
+| [오프닝](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.16.0/RisingStarTennis-Intro.mp4) · [모바일 영상](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.16.0/RisingStarTennis-Intro-Mobile.mp4) | 서아의 원래 포니테일과 새 경기복으로 촬영한 코트 영상 · 20초 |
+| [새 플레이 영상](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.16.0/RisingStarTennis-Tour.mp4) | 랭킹 선수 한 바퀴, 추천 코디, 라켓 뽑기와 마구 7종 · 37.5초 |
 | [대회 이야기](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.15.0/RisingStarTennis-Tour.mp4) | 고교, 국내, 월드 무대의 소개 영상 모음 |
+| [센터 코트 음원](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.16.0/RisingStarTennis-CenterCourt.mp3) · [WAV](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.16.0/RisingStarTennis-CenterCourt.wav) | 새 오프닝의 배경음악과 경기 사운드 믹스 |
 | [직접 연결 하이라이트](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.14.0/RisingStarTennis-Online.mp4) | v0.14.0 안드로이드 가상 기기 두 대의 친구전 · 42초 |
 | [능력치 50과 90 비교](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.14.0/RisingStarTennis-Growth.mp4) | 주력, 공속, 회전과 리턴 타이밍 · 20초 |
-| [Godot 프로젝트](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.15.0/RisingStarTennis-Godot.zip) | 게임, 온라인 코트 소스, 로컬 테스트와 제작 기록 |
+| [Godot 프로젝트](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.16.0/RisingStarTennis-Godot.zip) | 게임, 온라인 코트 소스, 로컬 테스트와 제작 기록 |
 
-[<img alt="라이징 스타 안드로이드 테스트 APK 설치 QR" src="guide/android-v0150.png" width="214">](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.15.0/RisingStarTennis-test.apk)
+[<img alt="라이징 스타 안드로이드 테스트 APK 설치 QR" src="guide/android-v0160.png" width="214">](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.16.0/RisingStarTennis-test.apk)
 
 휴대폰으로 설치 QR을 스캔하거나 **설치 APK**를 누르세요. 이전 버전이 설치된 기기에서는 **업데이트**를 선택하세요. 앱을 삭제하거나 기기 데이터를 지우면 커리어와 온라인 기록을 잃을 수 있습니다. 이전 테스트 버전과 같은 서명을 사용합니다.
 
-경기는 횟수 제한 없이 무료입니다. 화면의 상품 가격은 체험용으로 실제 결제가 발생하지 않습니다. 이번 버전은 안드로이드용입니다. [출시 정보](https://github.com/kmlist39-sys/rising-star-tennis/releases/tag/v0.15.0) · [이전 버전](https://github.com/kmlist39-sys/rising-star-tennis/releases)
+경기는 횟수 제한 없이 무료입니다. 화면의 상품 가격은 체험용으로 실제 결제가 발생하지 않습니다. 이번 버전은 안드로이드용입니다. [출시 정보](https://github.com/kmlist39-sys/rising-star-tennis/releases/tag/v0.16.0) · [이전 버전](https://github.com/kmlist39-sys/rising-star-tennis/releases)
 
 ### 다른 기기에서 이어 하기
 
@@ -38,7 +40,7 @@
 
 ![온라인 경기 전 두 선수의 OVR, 승점과 전적](guide/versus-v0150.webp)
 
-[서버 상태와 다운로드](https://rising-star-tennis.kmlist.chatgpt.site/)에서 두 기기에 v0.15.0을 설치하세요. 각자 선수 등록과 첫 상담을 마치면 홈 오른쪽 아래 **온라인**을 누를 수 있습니다. 부상을 입었다면 먼저 회복하세요.
+[서버 상태와 다운로드](https://rising-star-tennis.kmlist.chatgpt.site/)에서 두 기기에 v0.16.0을 설치하세요. 각자 선수 등록과 첫 상담을 마치면 홈 오른쪽 아래 **온라인**을 누를 수 있습니다. 부상을 입었다면 먼저 회복하세요.
 
 1. 새로 만든 선수 이름은 첫 온라인 닉네임으로 등록됩니다. 이전 버전에서 처음 접속하거나 오프라인으로 시작한 경우 중복 확인 후 이름을 등록하세요.
 2. **상대 찾기**를 누르면 OVR, 승점, 승률, 경기 수가 비슷한 상대부터 찾습니다. 처음에는 OVR 차이 12와 통산 승점 차이 220 이내, 1초가 지나면 26과 480 이내, 3초가 지나면 전체 대기자로 넓힙니다. 30초 후에는 **AI와 연습하기**를 선택할 수 있습니다. 연습 중에도 검색이 이어지며 다른 이용자가 연결되면 연습을 끝내고 대전으로 전환합니다.
@@ -50,13 +52,17 @@
 
 한 시즌은 한국 시간 월요일 0시부터 4주입니다. 시즌 승점은 1,000점으로 다시 시작합니다. 친구전은 이번 시즌 OVR과 장비에만 반영됩니다. 자동 매치에서 시즌 중 첫 경기를 마치면 시즌 순위에 포함됩니다.
 
-**온라인** 화면 위쪽에서 **시즌 랭킹** 또는 **OVR 랭킹**을 열고 선수 한 명을 누릅니다. 카드에서 현재 OVR과 네 가지 능력, 착용한 라켓·유니폼·모자·테니스공·스킨과 효과를 확인할 수 있습니다. 선수를 옆으로 밀면 뒤까지 볼 수 있어요. 이번 시즌은 최근 동기화한 장비가 반영되고 지난 시즌은 당시의 모습으로 남습니다.
+**온라인 → 시즌 랭킹 또는 OVR 랭킹 → 선수 이름**을 누르면 해당 선수 한 명이 나타납니다. 닉네임 옆의 공개 ID는 계정에 따라 정해지며 이름이 바뀌어도 유지됩니다. OVR과 파워, 컨트롤, 스피드, 체력, 유니폼과 장비 효과도 볼 수 있습니다. **선수만 보기**를 누르면 이름과 ID만 남습니다. **360° 회전**으로 한 바퀴 돌려 보거나 손가락으로 좌우로 돌리고 **얼굴 확대**로 표정을 살펴보세요. 이번 시즌의 착용 장비는 동기화할 때 갱신되며 지난 시즌 기록에는 손대지 않습니다.
 
 | 시즌 랭킹 | OVR 랭킹 |
 | --- | --- |
 | ![승점 기준 시즌 순위](guide/season-v0150.webp) | ![OVR 순위와 착용 장비](guide/ovr-v0150.webp) |
 
-![순위를 눌러 본 선수의 장비와 능력치](guide/kit-v0150.webp)
+| 선수 프로필 | 선수만 보기 |
+| --- | --- |
+| ![전체 능력치와 장비](guide/kit-v0160.webp) | ![이름과 ID만 남겨 보기](guide/solo-v0160.webp) |
+
+[웹에서 예시 선수 세 명을 돌려보세요](https://rising-star-tennis.kmlist.chatgpt.site/#season)
 
 <details>
 <summary>친구전 코드 입력 화면 보기</summary>
@@ -176,6 +182,12 @@
 
 ## 첫 경기
 
+고교 첫 대회에서는 상대가 코트 중앙 쪽으로 조금 느리게 받아칩니다. 긴 랠리와 방향 전환으로 빈틈을 만드세요. 첫 대회부터 점차 도움을 줄입니다. 월드와 온라인에서는 이 보정을 쓰지 않습니다.
+
+튜토리얼의 첫 리턴에서는 민트색 발자국이나 **여기 터치**를 눌러도 선수가 달려갑니다. 스틱을 움직이면 곧바로 직접 조작으로 전환됩니다. 샷은 계속 직접 누르고 떼는 방식입니다.
+
+![첫 리턴 발자국과 이동 안내](guide/learn-v0160.webp)
+
 처음 실행하면 기기 추천 화질과 경기 길이를 고릅니다. 커리어와 연습 경기의 기본은 **1세트 승리**입니다. 풀세트는 3세트 2선승입니다. 20초 인트로는 건너뛰거나 타이틀에서 다시 볼 수 있습니다.
 
 | ① 서브는 다시 누르기 | ② 랠리는 손 떼기 |
@@ -190,6 +202,10 @@
 
 ## 코트 컬렉션
 
+| 단발머리 교복 팩 | 아이돌 팩 |
+| --- | --- |
+| ![교복 세트와 구성품](guide/school-v0160.webp) | ![아이돌 세트와 구성품](guide/encore-v0160.webp) |
+
 ![코트 컬렉션 아홉 가지 착용 예시](guide/court-collection.webp)
 
 - **홈 → 헤어샵**에서 의상 9벌, 기본 24종을 포함한 헤어 42종, 장식 3종을 입어 보세요. 헤어 컬러는 기본색을 포함해 12종입니다. 선수를 좌우로 드래그해서 앞뒤를 확인하세요.
@@ -200,7 +216,7 @@
 
 ## 라켓 상점
 
-![마법의 라켓과 빛나는 마법의 라켓, 아스트라와 마구 라켓 진열대](guide/shop-v0150.webp)
+![마법의 라켓과 빛나는 마법의 라켓, 아스트라와 마구 라켓 진열대](guide/shop-v0160.webp)
 
 **상점** 첫 화면에서 물음표 라켓과 마구 라켓을 확인하세요. 30종 중 10종은 코인, 15종은 스타로 직접 구매합니다. 나머지 5종은 기본 장비 하나, 대회 우승 1·3·9회 보상 세 종, 빛나는 마법의 라켓 전용 한 종입니다.
 
@@ -212,12 +228,13 @@
 | 빙하의 심장 | 3,920스타 | 바운드 후 공이 낮게 깔립니다. |
 | 홍련 피닉스 | 3,960스타 | 첫 바운드 뒤 공이 높이 솟습니다. |
 | 뇌신 케라우노스 | 4,000스타 | 가속한 뒤 코트 밖으로 튑니다. |
-| 천궁 · 아스트라 | 빛나는 마법의 라켓 한정 | 천체 붕괴가 속도와 방향, 바운드 높이를 바꿉니다. 파워 +32, 컨트롤 +24, 스피드 +18, 체력 +12를 더하며 각 능력치는 100이 상한입니다. |
+| 천궁 · 아스트라 | 빛나는 마법의 라켓 한정 | 천체 붕괴가 속도와 방향, 바운드 높이를 바꿉니다. 파워 +13, 컨트롤 +6, 스피드 +5, 체력 +4, 차지 속도 +9%가 적용되며 각 능력치는 100이 상한입니다. |
 
 랠리에서는 끝까지 충전하고 정확한 타점에 놓으세요. 서브는 최적 시점에서 앞뒤 0.02초 안에 눌러야 합니다. 완전 퍼펙트가 없으면 일반 타구로 진행합니다.
 
 - **마법의 라켓**은 30스타, **빛나는 마법의 라켓**은 90스타입니다. 상점의 **구성 · 확률표**와 개봉 확인 창에서 등급별 확률과 대상 장비를 먼저 볼 수 있습니다.
 - 일반은 마구 0.75%, 빛나는 라켓은 마구 총 1.5%입니다. 빛나는 라켓의 마구 확률에 **천궁 · 아스트라 0.1%**가 포함됩니다. 추첨은 매번 독립적입니다. 슬롯에서 **스톱**을 누르면 정해진 라켓으로 즉시 멈춥니다. 버튼을 누르는 시점은 획득 확률에 영향을 주지 않습니다.
+- 라켓 옆에 마구, 한정 마구 등 등급을 표시합니다. 스타로 뽑은 결과창에서 차지 속도까지 다섯 가지 효과를 비교하고 **한 번 더**를 누를 수 있습니다. 다음 뽑기 비용이 표시됩니다. 시즌패스와 초보자 패키지 보상에는 다시 뽑기가 없습니다.
 - 중복 보상은 코인 라켓 250코인, 프리미엄 600코인, 마구 1,800코인, 한정 3,500코인입니다. **획득 내역**에서 최근 70회를 확인하세요.
 
 ## 성장과 커리어
@@ -236,7 +253,7 @@
 
 | 초보자 패키지와 시즌패스 | 대여 라켓 추첨 |
 | --- | --- |
-| ![루키 추천](guide/starters-v0150.webp) | ![라켓이 내려오는 슬롯과 스톱 버튼](guide/reel-v0150.webp) |
+| ![루키 추천](guide/starters-v0160.webp) | ![라켓이 내려오는 슬롯과 스톱 버튼](guide/reel-v0160.webp) |
 
 | 체험 상품 | 표시 가격 | 적용 내용 |
 | --- | --- | --- |
@@ -280,8 +297,8 @@
 
 ## 설치 파일 확인
 
-[GitHub 릴리스의 SHA-256 목록](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.15.0/RisingStarTennis-v0150-SHA256.txt)에서 설치 파일과 프로젝트, 영상과 QR의 검증값을 확인할 수 있습니다.
+[GitHub 릴리스의 SHA-256 목록](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v0.16.0/RisingStarTennis-v0160-SHA256.txt)에서 설치 파일과 프로젝트, 영상과 QR의 검증값을 확인할 수 있습니다.
 
 ```text
-087bab1975c27e5bbf77dfd99e8d265ce590f88acfea2f7c76d140ac84d0e126
+9d27e5e5218bff4c13f7fe5c28750f09a9303fd124254a64a20f9eae91543449
 ```
