@@ -2,7 +2,7 @@
 
 [![고교 코트에서 포핸드를 준비하는 서아](guide/first-serve.webp)](https://rising-star-tennis.kmlist.chatgpt.site/)
 
-**[Google Play에서 설치](https://play.google.com/store/apps/details?id=studio.risingstar.tennis)　·　[게임 홈페이지](https://rising-star-tennis.kmlist.chatgpt.site/)　·　[플레이 가이드](guide/play.md)**
+**[Google Play에서 설치](https://play.google.com/store/apps/details?id=studio.risingstar.tennis)　·　[게임 홈페이지](https://rising-star-tennis.kmlist.chatgpt.site/)　·　[스크린샷 8장](https://rising-star-tennis.kmlist.chatgpt.site/#screens)　·　[플레이 가이드](guide/play.md)**
 
 <img src="guide/all.jpg" width="38" alt="전체이용가" align="left">
 
@@ -24,13 +24,14 @@ Android 7 이상 64비트 · 한국어 · 무료 플레이 · 광고 및 인앱 
 
 ## 직접 키운 선수로 실시간 PvP
 
-서아의 첫 서브부터 아홉 번째 샷까지 랠리를 따라가 보세요. 게임을 실행한 두 기기를 직접 연결해 자동으로 진행한 경기에 중계와 선수 클로즈업을 더했습니다.
+서아의 첫 서브부터 아홉 번째 샷까지 랠리를 따라가 보세요. 한 PC에서 게임 두 개를 직접 연결해 자동으로 진행한 경기에 중계와 선수 클로즈업을 더했습니다. 영상에는 다음 업데이트의 마구 연출과 목소리가 담겨 있습니다.
 
 | 영상 | 바로 보기 | 원본 다운로드 |
 | --- | --- | --- |
 | 가로 광고 · 30초 | [실시간 대전](https://rising-star-tennis.kmlist.chatgpt.site/#opening) | [1080p · 60fps](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v1.0.1/RisingTennis-PvP-30s.mp4) |
 | 세로 쇼츠 · 20초 | [선수와 코트](https://rising-star-tennis.kmlist.chatgpt.site/#court) | [1080 × 1920 · 60fps](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v1.0.1/RisingTennis-Shorts-20s.mp4) |
 | 게임 오프닝 · 20초 | [서아의 첫 서브](https://rising-star-tennis.kmlist.chatgpt.site/film20/opening.mp4) | [Full HD](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v1.0.1/RisingTennis-Intro.mp4) · [4K](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v1.0.1/RisingTennis-Intro-4K.mp4) |
+| 마구 11종 미리보기 · 33초 | [도깨비 슛부터 흑룡 강림까지](https://rising-star-tennis.kmlist.chatgpt.site/#highlights) | [1080p · 60fps](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v1.0.1/RisingTennis-Signatures-11.mp4) |
 
 [영상 전체와 업데이트 내역](https://github.com/kmlist39-sys/rising-star-tennis/releases/tag/v1.0.1) · [한국어 자막과 스틸컷](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v1.0.1/RisingTennis-Captions-Posters.zip)
 
