@@ -1,0 +1,2 @@
+71c93cbfa6e370a419bffea2893c111feb6a912af4cf9bc8a5134520f6e36e2d  RisingTennis-Preview-1.0.2-25.apk
+cd7b9c6f90ecfacf6b8cecbdae8e747991de203672ef6e4c6234dcd131e12cce  coach25.bin
