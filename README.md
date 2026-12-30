@@ -35,6 +35,8 @@ Android 7 이상 64비트 · 한국어 · 무료 플레이 · 광고 및 인앱 
 
 [영상 전체와 업데이트 내역](https://github.com/kmlist39-sys/rising-star-tennis/releases/tag/v1.0.1) · [한국어 자막과 스틸컷](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v1.0.1/RisingTennis-Captions-Posters.zip)
 
+[게임 화면 8장](https://rising-star-tennis.kmlist.chatgpt.site/#screens) · [English](https://rising-star-tennis.kmlist.chatgpt.site/?gallery=en#screens) · [日本語](https://rising-star-tennis.kmlist.chatgpt.site/?gallery=ja#screens) · [영상 5편 한국어·영어·일본어 자막](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v1.0.1/RisingTennis-Captions-KO-EN-JA.zip)
+
 ## 첫 포인트
 
 | 서브 | 리턴 |
