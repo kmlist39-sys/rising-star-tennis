@@ -18,9 +18,21 @@ Android 7 이상 64비트 · 한국어 · 무료 플레이 · 광고 및 인앱 
 - [얼굴과 머리 576가지 조합](https://rising-star-tennis.kmlist.chatgpt.site/#draft)에서 선수를 돌려 보세요.
 - [마구 11종](https://rising-star-tennis.kmlist.chatgpt.site/#highlights)에서 도깨비 슛과 흑룡 강림의 궤적을 비교하세요.
 - [랭커 360°](https://rising-star-tennis.kmlist.chatgpt.site/#season)에서 닉네임을 고르고 선수의 모습과 장비를 보세요.
-- [20초 오프닝](https://rising-star-tennis.kmlist.chatgpt.site/#opening)과 [두 기기의 온라인 경기](https://rising-star-tennis.kmlist.chatgpt.site/#court)를 볼 수 있어요.
+- 실시간 PvP는 **7점 선취, 3세트 2선승**입니다. 경기 전 4초 동안 상대 전적을 확인할 수 있습니다.
 
 <br clear="right">
+
+## 직접 키운 선수로 실시간 PvP
+
+서아의 첫 서브부터 아홉 번째 샷까지 랠리를 따라가 보세요. 게임을 실행한 두 기기를 직접 연결해 자동으로 진행한 경기에 중계와 선수 클로즈업을 더했습니다.
+
+| 영상 | 바로 보기 | 원본 다운로드 |
+| --- | --- | --- |
+| 가로 광고 · 30초 | [실시간 대전](https://rising-star-tennis.kmlist.chatgpt.site/#opening) | [1080p · 60fps](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v1.0.1/RisingTennis-PvP-30s.mp4) |
+| 세로 쇼츠 · 20초 | [선수와 코트](https://rising-star-tennis.kmlist.chatgpt.site/#court) | [1080 × 1920 · 60fps](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v1.0.1/RisingTennis-Shorts-20s.mp4) |
+| 게임 오프닝 · 20초 | [서아의 첫 서브](https://rising-star-tennis.kmlist.chatgpt.site/film20/opening.mp4) | [Full HD](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v1.0.1/RisingTennis-Intro.mp4) · [4K](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v1.0.1/RisingTennis-Intro-4K.mp4) |
+
+[영상 전체와 업데이트 내역](https://github.com/kmlist39-sys/rising-star-tennis/releases/tag/v1.0.1) · [한국어 자막과 스틸컷](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v1.0.1/RisingTennis-Captions-Posters.zip)
 
 ## 첫 포인트
 
@@ -42,8 +54,10 @@ Android 7 이상 64비트 · 한국어 · 무료 플레이 · 광고 및 인앱 
 
 테스트판 체험 구매는 정식 결제 내역이 아닙니다. 체험용 프로 모드와 시즌패스는 정식 이용권으로 전환되지 않습니다.
 
-## Android 1.0.0
+## Android 1.0.1
 
-한국·일본·미국에서 Google Play로 배포합니다. 이 저장소의 과거 APK는 개발 중 테스트에 사용했습니다. **정식판 설치와 업데이트는 [Google Play](https://play.google.com/store/apps/details?id=studio.risingstar.tennis)에서 진행하세요.** 시즌패스는 해지 전까지 매월 자동 갱신됩니다. [정기 결제 관리](https://play.google.com/store/account/subscriptions)에서 다음 갱신을 중단할 수 있습니다.
+한국·일본·미국에서 Google Play로 배포합니다. 이 저장소의 과거 APK는 개발 중 테스트에 사용했습니다. **정식판 설치와 업데이트는 [Google Play](https://play.google.com/store/apps/details?id=studio.risingstar.tennis)에서 진행하세요.**
+
+한국 Google Play에서 **프로 모드는 5,900원 1회 구매**로 경기 후 광고를 제거합니다. 시즌패스는 월 4,900원이며 해지 전까지 자동 갱신됩니다. [정기 결제 관리](https://play.google.com/store/account/subscriptions)에서 다음 갱신을 중단할 수 있습니다.
 
 [게임 지원](https://kmlist39-sys.github.io/rising-star-tennis/)　·　[확률형 아이템 안내](https://kmlist39-sys.github.io/rising-star-tennis/#odds)　·　[개인정보처리방침](https://kmlist39-sys.github.io/rising-star-tennis/privacy.html)　·　[계정 및 데이터 삭제](https://kmlist39-sys.github.io/rising-star-tennis/delete.html)
