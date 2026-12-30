@@ -1,0 +1,137 @@
+{
+  "file": "RisingTennis-Preview-1.0.2-24.apk",
+  "size": 455080697,
+  "sha256": "9b0b1795e72ff9caef2e3c5b8cb1bda25a8a6cb2519c342323963dafc76a25f3",
+  "parts": [
+    {
+      "name": "r24/part-00.bin",
+      "sha256": "33fb6586d89cb07fd3ccb53a848514ea9eacb93867c4b7a9e2bcebd883b705d8",
+      "size": 18000000
+    },
+    {
+      "name": "r24/part-01.bin",
+      "sha256": "0bd2f5f281a8532669ffe68cca6bd1b9d2af873aaae5381864460e2c991ed63e",
+      "size": 18000000
+    },
+    {
+      "name": "r24/part-02.bin",
+      "sha256": "ace5fb1df0669faad4c641aa8c57936b436e52624440530189aca59704030c6a",
+      "size": 18000000
+    },
+    {
+      "name": "r24/part-03.bin",
+      "sha256": "9a04ab5e1d5bd7ec4a4b79915b414209fc3b74e1f633eca30cbc336ad7db8f41",
+      "size": 18000000
+    },
+    {
+      "name": "r24/part-04.bin",
+      "sha256": "187068a14a218e14dcd595811800a768e8a873007f0c92980e873ee152c90a68",
+      "size": 18000000
+    },
+    {
+      "name": "r24/part-05.bin",
+      "sha256": "c09badd8ccf8a3ac1ecd3b3617e52c7f088469c1066d53745367fcaadf2b2b65",
+      "size": 18000000
+    },
+    {
+      "name": "r24/part-06.bin",
+      "sha256": "dc4884ff9c7150f756674db143d406cc368c13f82e9fdc65f731d85b2650bea0",
+      "size": 18000000
+    },
+    {
+      "name": "r24/part-07.bin",
+      "sha256": "f642f4749aa403a07b3c34a77a2199ef59e188cc0dc305779e02a1b88e34c6b1",
+      "size": 18000000
+    },
+    {
+      "name": "r24/part-08.bin",
+      "sha256": "9a8cddfef43225584ddce63cd4e9129a7044d3e64b61c349a0510a97cddde6b3",
+      "size": 18000000
+    },
+    {
+      "name": "r24/part-09.bin",
+      "sha256": "fcd3419a416601bce7c62dc4ac5467ac19951320b370d7065972820f2641b9a1",
+      "size": 18000000
+    },
+    {
+      "name": "r24/part-10.bin",
+      "sha256": "30289db2343e0802d545f216a6926e498549cc23ded7e5cc02b2315fa79d5f46",
+      "size": 18000000
+    },
+    {
+      "name": "r24/part-11.bin",
+      "sha256": "2692fd4498baa61513c42a49f9651d684cd2805151bae97974ad052bdf77fe38",
+      "size": 18000000
+    },
+    {
+      "name": "r24/part-12.bin",
+      "sha256": "658063e23486800d2541a9eb2a1ac8855223b185c5efb1301a1a2f673b66a49a",
+      "size": 18000000
+    },
+    {
+      "name": "r24/part-13.bin",
+      "sha256": "5c726c5fbd0f08571fea135b6218ae577ad85e726a90ea246d4fb0f0147c3c90",
+      "size": 18000000
+    },
+    {
+      "name": "r24/part-14.bin",
+      "sha256": "8d9f22a4344e16047d861310b2991d36acae726f1030ad9223e1c988a576f812",
+      "size": 18000000
+    },
+    {
+      "name": "r24/part-15.bin",
+      "sha256": "738e8ffec788360852ac8d8ad7837e080d97809998ec3156d9f1deb10c4ac6b9",
+      "size": 18000000
+    },
+    {
+      "name": "r24/part-16.bin",
+      "sha256": "5cf457c8a2bbb4a951bb17988e80563117f42cc3089a58625901e2e2a91c3a22",
+      "size": 18000000
+    },
+    {
+      "name": "r24/part-17.bin",
+      "sha256": "960181a1d01469245426d174e829ca3e9fb4d3629bdfce47efd8740591d79ffa",
+      "size": 18000000
+    },
+    {
+      "name": "r24/part-18.bin",
+      "sha256": "cdeaab9fda2fd006cfbd7ee0915f24bb0b2e1d27f7e90aefe6db8cf32fe3ab2b",
+      "size": 18000000
+    },
+    {
+      "name": "r24/part-19.bin",
+      "sha256": "5e8de30c899c889c387b0eaead2239dcd33f5a98b335157f91025137706cf6b6",
+      "size": 18000000
+    },
+    {
+      "name": "r24/part-20.bin",
+      "sha256": "387c849f16c7d68a0424f0723550a95c2ff876c14e1f21dcfdd3eaff44a78f5e",
+      "size": 18000000
+    },
+    {
+      "name": "r24/part-21.bin",
+      "sha256": "4798b24e3ada1e3c94f7057f1b45cd43571d8ebfbc29280b3e9e687e10453375",
+      "size": 18000000
+    },
+    {
+      "name": "r24/part-22.bin",
+      "sha256": "ab7a1e88b9b3cbc2a7850cab54a7ffe5f180e9d53cd86d7d6ab49ec33fbc573d",
+      "size": 18000000
+    },
+    {
+      "name": "r24/part-23.bin",
+      "sha256": "691c3f24efd2e59fb4a6d179377d0e8968dda0d84cf26c22a084f6f552890ed5",
+      "size": 18000000
+    },
+    {
+      "name": "r24/part-24.bin",
+      "sha256": "90e32bbd9bd5ae1d068cfcd8c15ef14d1a84d7ea405cbf85ee7f8e124e5a57ae",
+      "size": 18000000
+    },
+    {
+      "name": "r24/part-25.bin",
+      "sha256": "b32bc8176b4904c709697d8d021524de60832e8d6554579b1c9f4011068ebed2",
+      "size": 5080697
+    }
+  ]
+}
