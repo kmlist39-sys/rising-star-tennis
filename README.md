@@ -28,13 +28,13 @@ Android 7 이상 64비트 · 한국어 · 무료 플레이 · 광고 및 인앱 
 
 | 영상 | 바로 보기 | 내려받기 |
 | --- | --- | --- |
-| Google Play · 30초 | [YouTube에서 보기](https://www.youtube.com/watch?v=ckBwrznxlN8) | [720p · 60fps](https://kmlist39-sys.github.io/rising-star-tennis/watch/RisingTennis-Play-30s.mp4?v=25r) |
-| 가로 광고 · 30초 | [실시간 대전](https://kmlist39-sys.github.io/rising-star-tennis/watch/?v=25r#PvP-30s) | [720p · 60fps](https://kmlist39-sys.github.io/rising-star-tennis/watch/RisingTennis-PvP-30s.mp4?v=25r) |
-| 세로 쇼츠 · 20초 | [네트 앞 승부](https://kmlist39-sys.github.io/rising-star-tennis/watch/?v=25r#Shorts-20s) | [세로 720p · 60fps](https://kmlist39-sys.github.io/rising-star-tennis/watch/RisingTennis-Shorts-20s.mp4?v=25r) |
+| Google Play · 30초 | [YouTube에서 보기](https://www.youtube.com/watch?v=ckBwrznxlN8) | [1080p 원본](https://kmlist39-sys.github.io/rising-star-tennis/watch/originals/?v=25m#play) · [720p · 60fps](https://kmlist39-sys.github.io/rising-star-tennis/watch/RisingTennis-Play-30s.mp4?v=25r) |
+| 가로 광고 · 30초 | [실시간 대전](https://kmlist39-sys.github.io/rising-star-tennis/watch/?v=25m#PvP-30s) | [1080p 원본](https://kmlist39-sys.github.io/rising-star-tennis/watch/originals/?v=25m#pvp) · [720p · 60fps](https://kmlist39-sys.github.io/rising-star-tennis/watch/RisingTennis-PvP-30s.mp4?v=25r) |
+| 세로 쇼츠 · 20초 | [네트 앞 승부](https://kmlist39-sys.github.io/rising-star-tennis/watch/?v=25m#Shorts-20s) | [1080p 원본](https://kmlist39-sys.github.io/rising-star-tennis/watch/originals/?v=25m#shorts) · [세로 720p · 60fps](https://kmlist39-sys.github.io/rising-star-tennis/watch/RisingTennis-Shorts-20s.mp4?v=25r) |
 | 게임 오프닝 · 20초 | [서아의 첫 서브](https://rising-star-tennis.kmlist.chatgpt.site/film20/opening.mp4) | [Full HD](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v1.0.1/RisingTennis-Intro.mp4) · [4K](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v1.0.1/RisingTennis-Intro-4K.mp4) |
 | 마구 11종 미리보기 · 33초 | [도깨비 슛부터 흑룡 강림까지](https://rising-star-tennis.kmlist.chatgpt.site/#highlights) | [1080p · 60fps](https://github.com/kmlist39-sys/rising-star-tennis/releases/download/v1.0.1/RisingTennis-Signatures-11.mp4) |
 
-[영상 모아보기](https://kmlist39-sys.github.io/rising-star-tennis/watch/?v=25r) · [리턴 중계부터 듣기](https://kmlist39-sys.github.io/rising-star-tennis/watch/?v=25r#Return-25) · [광고 3편의 한국어·영어·일본어 자막](https://kmlist39-sys.github.io/rising-star-tennis/watch/RisingTennis-Captions-25.zip)
+[영상 모아보기](https://kmlist39-sys.github.io/rising-star-tennis/watch/?v=25m) · [리턴 중계부터 듣기](https://kmlist39-sys.github.io/rising-star-tennis/watch/?v=25m#Return-25) · [광고 3편의 한국어·영어·일본어 자막](https://kmlist39-sys.github.io/rising-star-tennis/watch/RisingTennis-Captions-25.zip)
 
 [게임 화면 8장](https://rising-star-tennis.kmlist.chatgpt.site/#screens) · [English](https://rising-star-tennis.kmlist.chatgpt.site/?gallery=en#screens) · [日本語](https://rising-star-tennis.kmlist.chatgpt.site/?gallery=ja#screens)
 
