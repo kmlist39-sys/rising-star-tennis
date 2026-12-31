@@ -1,0 +1,183 @@
+{
+  "PvP-30s": {
+    "name": "RisingTennis-PvP-30s.mp4",
+    "size": 137944805,
+    "sha": "6ac60f484ff830a25d8f8b507b061c7c6a64320eaecbcba3439d54fb275c057d",
+    "parts": [
+      [
+        "wide-header.bin",
+        49342,
+        "7c41bef9d678301b6e6399df06cc37c3b53b018cebf8343129a85cd9b17bd0db"
+      ],
+      [
+        "match-01.bin",
+        13500000,
+        "4640ce09420c33d0da64d213ce8e437d8938fa7099409a6c2b76101faa6abe23"
+      ],
+      [
+        "match-02.bin",
+        13500000,
+        "044e4f791b083811bf821a8c7f678c30637d93fdf1e06eb257462e517cbd127d"
+      ],
+      [
+        "match-03.bin",
+        13500000,
+        "46747cd2b9408a0c67d03e26005a4c1052ef8ebe991ab352586d3f145289bde2"
+      ],
+      [
+        "match-04.bin",
+        13500000,
+        "617f5535b0eb01bda9c1d90ddf70e791e5e9f9abf3bb87f8224ccee6282a9b8e"
+      ],
+      [
+        "match-05.bin",
+        13500000,
+        "9a11e5f3f6fcf827a1a2e124385feb43d917a66646da69806f153d9b40e9e0f8"
+      ],
+      [
+        "match-06.bin",
+        13500000,
+        "915752b00b0bad8f25a2102ca0169eaae54fc64f19dac9cbd9272e76dd26206e"
+      ],
+      [
+        "match-07.bin",
+        13500000,
+        "0f85382354684a4f923ae9ceb60859b8425f449dcab74e993210b85f3d7f63ca"
+      ],
+      [
+        "match-08.bin",
+        13500000,
+        "45f8fd0e00896163201cb15d713b0cbc0638d597a3c2d74c78fb038aa3f9d0b9"
+      ],
+      [
+        "match-09.bin",
+        13500000,
+        "d936a8b8c1b523a4fea67ba1f806bb310422ea63d5445a02ae88edff18927cef"
+      ],
+      [
+        "match-10.bin",
+        6950560,
+        "add9f1188a89c439c973cbd93c291ede4a60aa446402c32f252686acafcc8162"
+      ],
+      [
+        "wide-end-01.bin",
+        9444903,
+        "b05292ed8966560f9b1203ff4894a6d4aebc76b7bbae527f1c4385f914f1cbae"
+      ]
+    ]
+  },
+  "Play-30s": {
+    "name": "RisingTennis-Play-30s.mp4",
+    "size": 137998463,
+    "sha": "d20e1df3790dbcd817d7b4e110d68378d2c761634bc2d877a6e77574547b019b",
+    "parts": [
+      [
+        "store-header.bin",
+        49342,
+        "74b858f28ab779fc1b13f7499c8031465e30b2f3c30da626e8149521496c1e63"
+      ],
+      [
+        "match-01.bin",
+        13500000,
+        "4640ce09420c33d0da64d213ce8e437d8938fa7099409a6c2b76101faa6abe23"
+      ],
+      [
+        "match-02.bin",
+        13500000,
+        "044e4f791b083811bf821a8c7f678c30637d93fdf1e06eb257462e517cbd127d"
+      ],
+      [
+        "match-03.bin",
+        13500000,
+        "46747cd2b9408a0c67d03e26005a4c1052ef8ebe991ab352586d3f145289bde2"
+      ],
+      [
+        "match-04.bin",
+        13500000,
+        "617f5535b0eb01bda9c1d90ddf70e791e5e9f9abf3bb87f8224ccee6282a9b8e"
+      ],
+      [
+        "match-05.bin",
+        13500000,
+        "9a11e5f3f6fcf827a1a2e124385feb43d917a66646da69806f153d9b40e9e0f8"
+      ],
+      [
+        "match-06.bin",
+        13500000,
+        "915752b00b0bad8f25a2102ca0169eaae54fc64f19dac9cbd9272e76dd26206e"
+      ],
+      [
+        "match-07.bin",
+        13500000,
+        "0f85382354684a4f923ae9ceb60859b8425f449dcab74e993210b85f3d7f63ca"
+      ],
+      [
+        "match-08.bin",
+        13500000,
+        "45f8fd0e00896163201cb15d713b0cbc0638d597a3c2d74c78fb038aa3f9d0b9"
+      ],
+      [
+        "match-09.bin",
+        13500000,
+        "d936a8b8c1b523a4fea67ba1f806bb310422ea63d5445a02ae88edff18927cef"
+      ],
+      [
+        "match-10.bin",
+        6950560,
+        "add9f1188a89c439c973cbd93c291ede4a60aa446402c32f252686acafcc8162"
+      ],
+      [
+        "store-end-01.bin",
+        9498561,
+        "f54e031f7202ad5d3fa919f12c1166997c3012be1eb8c2135e4c5ba611142339"
+      ]
+    ]
+  },
+  "Shorts-20s": {
+    "name": "RisingTennis-Shorts-20s.mp4",
+    "size": 95731006,
+    "sha": "81e27b581088d60edc97900d3acb705924577f85f8f0d5152b594dffec6a56dc",
+    "parts": [
+      [
+        "vertical-01.bin",
+        13500000,
+        "c8561c7809cd2ff854679e80122d795fa77bf529e1194aa9275a05ac4922e298"
+      ],
+      [
+        "vertical-02.bin",
+        13500000,
+        "ca1aa8860e4d3b85e8b5f253bf189552ef63a950e6263b4e2a0614f5b4d109b0"
+      ],
+      [
+        "vertical-03.bin",
+        13500000,
+        "300d2d7719cddac5394d115b3b658094a3dc368bba59d78b8a47a168c6c0c908"
+      ],
+      [
+        "vertical-04.bin",
+        13500000,
+        "e3949d270feb3e80913b98261fbca714be1a7f559cddb7755e753f504130aa90"
+      ],
+      [
+        "vertical-05.bin",
+        13500000,
+        "4796ccb07e00a80653e6c9f49610c04d59a84a51d209161fe203048b1777b522"
+      ],
+      [
+        "vertical-06.bin",
+        13500000,
+        "e573452a5ea09746cdaa8d46701d7c5ece6b1075cda7bdbf69ed31df2edbb052"
+      ],
+      [
+        "vertical-07.bin",
+        13500000,
+        "f1f0a0b1dad2d61fccb5a945547ad3f9210ce006e4d1b2786986c7e52b32b6e9"
+      ],
+      [
+        "vertical-08.bin",
+        1231006,
+        "43e70e436f214ddfa1137c217f165890bc35c196e07f9657d0631e276d511ca4"
+      ]
+    ]
+  }
+}
